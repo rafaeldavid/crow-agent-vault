@@ -1,3 +1,5 @@
+> **Moved.** Crow Vault now lives in [crow-direct/crow](https://github.com/crow-direct/crow/tree/main/vault) under `vault/`, with its full history and the `vault-stable-1` tag; commit IDs are unchanged. This repository is archived and read-only.
+
 # Crow Vault
 
 Spend controls for AI agents, enforced on chain.
